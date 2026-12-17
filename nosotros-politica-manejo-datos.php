@@ -180,6 +180,38 @@
 								</ol>
 							</div>
 						</div>
+						<div>
+							<input id="caf-7" name="custom-accordion-7" type="checkbox">
+							<label for="caf-7">Eliminación de cuenta</label>
+							<div class="custom-article custom-large mb-5">
+								<ol>
+									<p>
+										En <b>PASSUS</b> respetamos tus derechos sobre tus datos personales. Puedes solicitar la eliminación de tu cuenta de acceso a Oficina Virtual.
+									</p>	
+									<p>
+										<b>Importante:</b> esta solicitud no implica la eliminación de tu historia clínica ni de los documentos asistenciales que PASSUS debe conservar por disposición legal.
+									</p>
+									<p>
+										<b>¿Qué información se puede eliminar?</b><br>
+										<b>¿Qué información debe conservar PASSUS?</b><br>
+										<b>¿Cómo solicitar la eliminación?</b><br>
+										Completa el siguiente formulario: <a href="https://fpqrs.passus.cloud/eliminacion-cuenta">Solicitud de eliminación</a>. <b>PASSUS</b> verificará tu identidad y evaluará qué información puede eliminarse y cuál debe conservarse legalmente.
+									</p>
+									<ol class="acordeon">	
+										<li>Soportes administrativos y de facturación sujetos a obligaciones legales.</li>
+										<li>Documentos sujetos a conservación legal.</li>
+										<li>Evoluciones y registros asistenciales.</li>
+										<li>Historia clínica.</li>
+										<li>Datos exclusivos de la cuenta que no deban conservarse por otra finalidad legítima.</li>
+										<li>Preferencias de la aplicación.</li>
+										<li>Sesiones activas y tokens.</li>
+										<li>Credenciales de acceso.</li>
+									</ol>	
+
+								</ol>
+							</div>
+						</div>
+
 					</div>
 				</div>
 			</div>

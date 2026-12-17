@@ -362,9 +362,8 @@ COLOR VERDE PASSUS #00A54F -->
         </div>
 
 
-
-
-
+        <!-- Modal emergente imagen de atención -->
+        <?php include('includes/_modal_emergente.php'); ?>
 
 
         <!-- Footer -->

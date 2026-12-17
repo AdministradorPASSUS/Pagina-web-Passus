@@ -101,6 +101,7 @@
 						<!-- <a class="dropdown-item" href="nosotros-politica-participacion-ciudadana">Política de Participación ciudadana</a> -->
 						<a class="dropdown-item" href="asociacion-usuarios">Asociación de usuarios</a>
 						<a class="dropdown-item" href="trabaja-nosotros">Trabaja con nosotros</a>
+					<!--	<a class="dropdown-item" href="trabaja-nosotros">Eliminación de cuenta</a> -->
 					</div>
 				</li>
 				<li class="nav-item dropdown">

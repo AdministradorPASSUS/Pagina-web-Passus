@@ -101,7 +101,7 @@
                         <li>Reprogramación de citas</li>
                         <li>Solicitudes de Tesorería</li>
                         <li>Envío de historia clínica ó informes finales</li>
-                        <li>Política de Multas por inasitencia</li>
+                        <li>Eliminación de cuenta.</li>
                     </ul>
                 </div>
             </a>
