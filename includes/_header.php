@@ -1,6 +1,6 @@
 <!-- Header -->
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
-<link rel="stylesheet" type="text/css" href="styles/header_top.css">
+<link rel="stylesheet" type="text/css" href="styles/header_top.css?v=2.2">
 
 
 <?php include('includes/_boton_whatsapp.php'); ?>
@@ -98,8 +98,8 @@
 						<a class="dropdown-item" href="nosotros-nuestras-politicas">Nuestras Políticas</a>
 						<a class="dropdown-item" href="nosotros-politica-manejo-datos">Política Manejo de Datos</a>
 						<a class="dropdown-item" href="nosotros-politica-agendamiento-web">Términos y condiciones Servicio Web</a>
-						<!-- <a class="dropdown-item" href="nosotros-politica-participacion-ciudadana">Política de Participación ciudadana</a> -->
-						<a class="dropdown-item" href="asociacion-usuarios">Asociación de usuarios</a>
+						<a class="dropdown-item" href="nosotros-politica-participacion-ciudadana">Política de Participación ciudadana</a>
+						<!-- <a class="dropdown-item" href="asociacion-usuarios">Asociación de usuarios</a> -->
 						<a class="dropdown-item" href="trabaja-nosotros">Trabaja con nosotros</a>
 					<!--	<a class="dropdown-item" href="trabaja-nosotros">Eliminación de cuenta</a> -->
 					</div>
@@ -133,24 +133,32 @@
 				<li class="nav-item">
 					<a class="nav-link" href="preguntas-frecuentes">Preguntas</a>
 				</li>
-				<li class="nav-item">
+				<!-- <li class="nav-item">
 					<a class="nav-link" href="usuarios">Usuarios</a>
-				</li>
+				</li>-->
 				<!-- <li class="nav-item">
 						<a class="nav-link pago-en-linea" href="pagos-en-linea-solicitar.php" target="_blank">Pagos en línea</a>
 					</li> -->
 				<li class="nav-item">
 					<a class="nav-link" href="contactanos">Contáctanos</a>
 				</li>
-
 			</ul>
 		</nav>
 
 		<!-- BOTON ASIGNACION DE CITA -->
 
-		<div style="margin-left:20px;">
-			<a class="nav-link" href="https://oficinavirtual.passusips.com/inicio" target="_blank">
+		<div class="header_actions">
+			<a class="nav-link header_appointment_link" href="https://oficinavirtual.passusips.com/inicio" target="_blank">
 				<button class="botonA"><b>¡Agendate aquí!</b></button>
+			</a>
+			<a class="header_portal_link"
+				href="https://sgi.passusips.com/"
+				target="_blank"
+				rel="noopener noreferrer"
+				aria-label="Portal colaborador"
+				title="Portal colaborador">
+				<i class="far fa-user-circle" aria-hidden="true"></i>
+				<span class="header_portal_label">Portal colaborador</span>
 			</a>
 		</div>
 		<div class="header_extra d-flex flex-row align-items-center justify-content-end ml-auto">
@@ -197,8 +205,8 @@
 					<a class="dropdown-item" href="nosotros-nuestras-politicas" style="font-size: 13px;">Nuestras Políticas</a>
 					<a class="dropdown-item" href="nosotros-politica-manejo-datos" style="font-size: 13px;">Política Manejo de Datos</a>
 					<a class="dropdown-item" href="nosotros-politica-agendamiento-web" style="font-size: 12px;">Términos y condiciones Servicio Web</a>
-					<!-- <a class="dropdown-item" href="nosotros-politica-participacion-ciudadana" style="font-size: 12px;">Política de Participación ciudadana</a> -->
-					<a class="dropdown-item" href="asociacion-usuarios" style="font-size: 12px;">Asociación de usuarios</a>
+					<a class="dropdown-item" href="nosotros-politica-participacion-ciudadana" style="font-size: 12px;">Política de Participación ciudadana</a> 
+					<!--<a class="dropdown-item" href="asociacion-usuarios" style="font-size: 12px;">Asociación de usuarios</a>-->
 					<a class="dropdown-item" href="trabaja-nosotros" style="font-size: 13px;">Trabaja con nosotros</a>
 				</div>
 			</li>
@@ -229,8 +237,17 @@
 			        </div>
 				</li> -->
 			<li><a href="preguntas-frecuentes">Preguntas</a></li>
-			<li><a href="usuarios">Usuarios</a></li>
+			<!--<li><a href="usuarios">Usuarios</a></li>-->
 			<li><a href="contactanos">Contáctanos</a></li>
+			<li class="menu_portal_item">
+				<a class="menu_portal_link"
+					href="https://sgi.passusips.com/"
+					target="_blank"
+					rel="noopener noreferrer">
+					<i class="far fa-user-circle" aria-hidden="true"></i>
+					Portal colaborador
+				</a>
+			</li>
 		</ul>
 	</nav>
 	<div class="social menu_social">

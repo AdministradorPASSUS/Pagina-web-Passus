@@ -26,6 +26,17 @@
 			<li>
 				<p class="footer_passus">Somos una entidad especializada en salud y bienestar, enfocada en rehabilitación terapéutica integral, con un equipo altamente calificado y espacios diseñados para brindar atención de calidad. </p>
 			</li>
+			<li>
+				<div class="portal-usuarios">
+					<a class="nav-link portal-usuarios"
+						href="https://sgi.passusips.com/"
+						target="_blank"
+						style="color: #00933f !important; font-size: 17px; margin-bottom: -32px; margin-top: 27px;">
+						<i class="fa-regular fa-circle-user" style="color: #00933f !important;"></i>
+						<span class="texto-link" style="color: #00933f !important;">Portal colaborador</span>
+					</a>
+				</div>
+			</li>
 		</ul>
 	</div>
 
